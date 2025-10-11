@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handy-api-toolkit"
+version = "0.1.0"
+description = "Utilities for working with The Handy API including NFC-driven media sync workflows"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "mutagen",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
