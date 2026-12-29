@@ -26,3 +26,8 @@ sends the correct `syncSet`, `syncPrepare` and `syncPlay` calls with streaming a
 2. Replace `AudioStreamManager` with an ExoPlayer-based implementation that streams directly to the device speakers.
 3. Store pre-downloaded stroke CSV files in `Room` to support offline playback.
 4. Gate the device key with encrypted storage such as `EncryptedSharedPreferences`.
+
+## License
+
+Original work by cyy1133 is available under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
+The Gradle Wrapper retains its [Apache-2.0 license](https://www.apache.org/licenses/LICENSE-2.0).
